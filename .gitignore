@@ -1,0 +1,20 @@
+
+# Simulation files
+*.vcd
+*.vvp
+*.log
+
+# Simulation directories
+work/
+csrc/
+
+# Vivado generated files
+.Xil/
+xsim.dir/
+*.jou
+*.wdb
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
